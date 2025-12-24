@@ -7,7 +7,7 @@ module "rg" {
 module "storage" {
   depends_on = [ module.rg ]
   source              = "../child_module/storage_account"
-  name                = "sonustgsea"
+  name                = "sonustgmy"
   location            = var.location
   resource_group_name = module.rg.rg_name
 }

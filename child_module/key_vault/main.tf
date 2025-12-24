@@ -1,5 +1,5 @@
 resource "azurerm_key_vault" "kv" {
-  name                = "sonu-kv-sea"
+  name                = "sonu-kv-my"
   location            = var.location
   resource_group_name = var.resource_group_name
 
